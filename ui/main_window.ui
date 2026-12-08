@@ -1,0 +1,1342 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1200</width>
+    <height>740</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>980</width>
+    <height>640</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Sistem Manajemen Stok Gudang</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="horizontalLayout_root">
+    <property name="spacing">
+     <number>0</number>
+    </property>
+    <property name="leftMargin">
+     <number>0</number>
+    </property>
+    <property name="topMargin">
+     <number>0</number>
+    </property>
+    <property name="rightMargin">
+     <number>0</number>
+    </property>
+    <property name="bottomMargin">
+     <number>0</number>
+    </property>
+    <item>
+     <widget class="QFrame" name="frame_sidebar">
+      <property name="minimumSize">
+       <size>
+        <width>240</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>240</width>
+        <height>16777215</height>
+       </size>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout_sidebar">
+       <property name="spacing">
+        <number>6</number>
+       </property>
+       <property name="leftMargin">
+        <number>14</number>
+       </property>
+       <property name="topMargin">
+        <number>18</number>
+       </property>
+       <property name="rightMargin">
+        <number>14</number>
+       </property>
+       <property name="bottomMargin">
+        <number>16</number>
+       </property>
+       <item>
+        <widget class="QLabel" name="label_app_brand">
+         <property name="font">
+          <font>
+           <pointsize>13</pointsize>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="text">
+          <string>GUDANGKU WMS</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QFrame" name="frame_user_badge">
+         <property name="frameShape">
+          <enum>QFrame::StyledPanel</enum>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayout_badge">
+          <property name="spacing">
+           <number>2</number>
+          </property>
+          <property name="leftMargin">
+           <number>10</number>
+          </property>
+          <property name="topMargin">
+           <number>8</number>
+          </property>
+          <property name="rightMargin">
+           <number>10</number>
+          </property>
+          <property name="bottomMargin">
+           <number>8</number>
+          </property>
+          <item>
+           <widget class="QLabel" name="label_user_name">
+            <property name="font">
+             <font>
+              <bold>true</bold>
+             </font>
+            </property>
+            <property name="text">
+             <string>Nama Pengguna</string>
+            </property>
+            <property name="wordWrap">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="label_user_role">
+            <property name="text">
+             <string>Role</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="Line" name="line_nav_top">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_nav_dashboard">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>36</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>Dashboard Analytics</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_nav_users">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>36</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>Kelola Data User</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_nav_products">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>36</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>Master Barang</string>
+         </property>
+         <property name="icon">
+          <iconset>
+           <normaloff>icons/barang.png</normaloff>icons/barang.png</iconset>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_nav_categories">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>36</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>Kategori Barang</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_nav_suppliers">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>36</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>Master Supplier</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_nav_inbound">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>36</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>Pembelian / Inbound</string>
+         </property>
+         <property name="icon">
+          <iconset>
+           <normaloff>icons/beli.png</normaloff>icons/beli.png</iconset>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_nav_outbound">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>36</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>Barang Keluar / Outbound</string>
+         </property>
+         <property name="icon">
+          <iconset>
+           <normaloff>icons/jual.png</normaloff>icons/jual.png</iconset>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_nav_opname">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>36</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>Stok Opname</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_nav_logs">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>36</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>Audit Log &amp; Mutasi</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_nav_reports">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>36</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>Laporan (CSV / PDF)</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <spacer name="verticalSpacer_sidebar">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>40</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_logout">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>36</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>Logout</string>
+         </property>
+         <property name="icon">
+          <iconset>
+           <normaloff>icons/logout.png</normaloff>icons/logout.png</iconset>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QStackedWidget" name="stackedWidget_pages">
+      <property name="currentIndex">
+       <number>0</number>
+      </property>
+      <!-- PAGE 0: DASHBOARD ANALYTICS (MANAJER GUDANG) -->
+      <widget class="QWidget" name="page_dashboard">
+       <layout class="QVBoxLayout" name="verticalLayout_dashboard">
+        <property name="spacing">
+         <number>14</number>
+        </property>
+        <property name="leftMargin">
+         <number>20</number>
+        </property>
+        <property name="topMargin">
+         <number>18</number>
+        </property>
+        <property name="rightMargin">
+         <number>20</number>
+        </property>
+        <property name="bottomMargin">
+         <number>18</number>
+        </property>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_dash_header">
+          <item>
+           <widget class="QLabel" name="label_dash_title">
+            <property name="font">
+             <font>
+              <pointsize>16</pointsize>
+              <bold>true</bold>
+             </font>
+            </property>
+            <property name="text">
+             <string>Dashboard Analytics Gudang</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="horizontalSpacer_dash">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>40</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_refresh_dashboard">
+            <property name="minimumSize">
+             <size>
+              <width>110</width>
+              <height>34</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>Muat Ulang</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_kpis">
+          <property name="spacing">
+           <number>12</number>
+          </property>
+          <item>
+           <widget class="QFrame" name="frame_kpi_sku">
+            <property name="frameShape">
+             <enum>QFrame::StyledPanel</enum>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_kpi_1">
+             <item>
+              <widget class="QLabel" name="label_kpi_sku_title">
+               <property name="text">
+                <string>Total Jenis Barang (SKU)</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_kpi_sku">
+               <property name="font">
+                <font>
+                 <pointsize>18</pointsize>
+                 <bold>true</bold>
+                </font>
+               </property>
+               <property name="text">
+                <string>0</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="frame_kpi_units">
+            <property name="frameShape">
+             <enum>QFrame::StyledPanel</enum>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_kpi_2">
+             <item>
+              <widget class="QLabel" name="label_kpi_units_title">
+               <property name="text">
+                <string>Total Unit Tersedia</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_kpi_units">
+               <property name="font">
+                <font>
+                 <pointsize>18</pointsize>
+                 <bold>true</bold>
+                </font>
+               </property>
+               <property name="text">
+                <string>0</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="frame_kpi_asset">
+            <property name="frameShape">
+             <enum>QFrame::StyledPanel</enum>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_kpi_3">
+             <item>
+              <widget class="QLabel" name="label_kpi_asset_title">
+               <property name="text">
+                <string>Estimasi Nilai Aset Stok</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_kpi_asset">
+               <property name="font">
+                <font>
+                 <pointsize>18</pointsize>
+                 <bold>true</bold>
+                </font>
+               </property>
+               <property name="text">
+                <string>Rp 0</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="frame_kpi_low_stock">
+            <property name="frameShape">
+             <enum>QFrame::StyledPanel</enum>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_kpi_4">
+             <item>
+              <widget class="QLabel" name="label_kpi_low_title">
+               <property name="text">
+                <string>Peringatan Stok Minimum</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_kpi_low_stock">
+               <property name="font">
+                <font>
+                 <pointsize>18</pointsize>
+                 <bold>true</bold>
+                </font>
+               </property>
+               <property name="text">
+                <string>0</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_tx_summary_30d">
+          <property name="text">
+           <string>Ringkasan 30 Hari Terakhir: -</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_dash_body">
+          <property name="spacing">
+           <number>14</number>
+          </property>
+          <item>
+           <widget class="QGroupBox" name="groupBox_chart">
+            <property name="title">
+             <string>Grafik Mutasi Stok (7 Hari Terakhir)</string>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_chart_host">
+             <item>
+              <widget class="QFrame" name="frame_chart_container">
+               <property name="minimumSize">
+                <size>
+                 <width>380</width>
+                 <height>260</height>
+                </size>
+               </property>
+               <layout class="QVBoxLayout" name="verticalLayout_chart_container"/>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QGroupBox" name="groupBox_low_stock">
+            <property name="title">
+             <string>Daftar Peringatan Stok Minimum (Perlu Restock)</string>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_low_stock">
+             <item>
+              <widget class="QTableWidget" name="table_low_stock"/>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+      <!-- PAGE 1: KELOLA USER (ADMIN) -->
+      <widget class="QWidget" name="page_users">
+       <layout class="QVBoxLayout" name="verticalLayout_users">
+        <property name="spacing">
+         <number>12</number>
+        </property>
+        <property name="leftMargin">
+         <number>20</number>
+        </property>
+        <property name="topMargin">
+         <number>18</number>
+        </property>
+        <property name="rightMargin">
+         <number>20</number>
+        </property>
+        <property name="bottomMargin">
+         <number>18</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="label_users_title">
+          <property name="font">
+           <font>
+            <pointsize>16</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="text">
+           <string>Kelola Data User &amp; Hak Akses</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_users_toolbar">
+          <item>
+           <widget class="QLineEdit" name="lineEdit_search_user">
+            <property name="placeholderText">
+             <string>Cari nama, username, atau role...</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_add_user">
+            <property name="text">
+             <string>Tambah User</string>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>icons/tambah.png</normaloff>icons/tambah.png</iconset>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_edit_user">
+            <property name="text">
+             <string>Ubah User</string>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>icons/ubah.png</normaloff>icons/ubah.png</iconset>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_delete_user">
+            <property name="text">
+             <string>Hapus User</string>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>icons/hapus.png</normaloff>icons/hapus.png</iconset>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_refresh_user">
+            <property name="text">
+             <string>Refresh</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="table_users"/>
+        </item>
+       </layout>
+      </widget>
+      <!-- PAGE 2: MASTER BARANG (STAF GUDANG) -->
+      <widget class="QWidget" name="page_products">
+       <layout class="QVBoxLayout" name="verticalLayout_products">
+        <property name="spacing">
+         <number>12</number>
+        </property>
+        <property name="leftMargin">
+         <number>20</number>
+        </property>
+        <property name="topMargin">
+         <number>18</number>
+        </property>
+        <property name="rightMargin">
+         <number>20</number>
+        </property>
+        <property name="bottomMargin">
+         <number>18</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="label_products_title">
+          <property name="font">
+           <font>
+            <pointsize>16</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="text">
+           <string>Master Data Barang</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_products_toolbar">
+          <item>
+           <widget class="QLineEdit" name="lineEdit_search_product">
+            <property name="placeholderText">
+             <string>Cari SKU, nama barang, atau lokasi rak...</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QComboBox" name="combo_filter_category"/>
+          </item>
+          <item>
+           <widget class="QCheckBox" name="check_low_stock_only">
+            <property name="text">
+             <string>Stok Menipis</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_add_product">
+            <property name="text">
+             <string>Tambah</string>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>icons/tambah.png</normaloff>icons/tambah.png</iconset>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_edit_product">
+            <property name="text">
+             <string>Ubah</string>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>icons/ubah.png</normaloff>icons/ubah.png</iconset>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_delete_product">
+            <property name="text">
+             <string>Hapus</string>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>icons/hapus.png</normaloff>icons/hapus.png</iconset>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_refresh_product">
+            <property name="text">
+             <string>Refresh</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="table_products"/>
+        </item>
+       </layout>
+      </widget>
+      <!-- PAGE 3: KATEGORI BARANG (STAF GUDANG) -->
+      <widget class="QWidget" name="page_categories">
+       <layout class="QVBoxLayout" name="verticalLayout_categories">
+        <property name="spacing">
+         <number>12</number>
+        </property>
+        <property name="leftMargin">
+         <number>20</number>
+        </property>
+        <property name="topMargin">
+         <number>18</number>
+        </property>
+        <property name="rightMargin">
+         <number>20</number>
+        </property>
+        <property name="bottomMargin">
+         <number>18</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="label_categories_title">
+          <property name="font">
+           <font>
+            <pointsize>16</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="text">
+           <string>Master Kategori Barang</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_categories_toolbar">
+          <item>
+           <widget class="QLineEdit" name="lineEdit_search_category">
+            <property name="placeholderText">
+             <string>Cari nama atau deskripsi kategori...</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_add_category">
+            <property name="text">
+             <string>Tambah</string>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>icons/tambah.png</normaloff>icons/tambah.png</iconset>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_edit_category">
+            <property name="text">
+             <string>Ubah</string>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>icons/ubah.png</normaloff>icons/ubah.png</iconset>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_delete_category">
+            <property name="text">
+             <string>Hapus</string>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>icons/hapus.png</normaloff>icons/hapus.png</iconset>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_refresh_category">
+            <property name="text">
+             <string>Refresh</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="table_categories"/>
+        </item>
+       </layout>
+      </widget>
+      <!-- PAGE 4: MASTER SUPPLIER (STAF GUDANG) -->
+      <widget class="QWidget" name="page_suppliers">
+       <layout class="QVBoxLayout" name="verticalLayout_suppliers">
+        <property name="spacing">
+         <number>12</number>
+        </property>
+        <property name="leftMargin">
+         <number>20</number>
+        </property>
+        <property name="topMargin">
+         <number>18</number>
+        </property>
+        <property name="rightMargin">
+         <number>20</number>
+        </property>
+        <property name="bottomMargin">
+         <number>18</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="label_suppliers_title">
+          <property name="font">
+           <font>
+            <pointsize>16</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="text">
+           <string>Master Data Supplier</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_suppliers_toolbar">
+          <item>
+           <widget class="QLineEdit" name="lineEdit_search_supplier">
+            <property name="placeholderText">
+             <string>Cari kode, nama supplier, atau telepon...</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_add_supplier">
+            <property name="text">
+             <string>Tambah</string>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>icons/tambah.png</normaloff>icons/tambah.png</iconset>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_edit_supplier">
+            <property name="text">
+             <string>Ubah</string>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>icons/ubah.png</normaloff>icons/ubah.png</iconset>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_delete_supplier">
+            <property name="text">
+             <string>Hapus</string>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>icons/hapus.png</normaloff>icons/hapus.png</iconset>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_refresh_supplier">
+            <property name="text">
+             <string>Refresh</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="table_suppliers"/>
+        </item>
+       </layout>
+      </widget>
+      <!-- PAGE 5: TRANSAKSI INBOUND (STAF GUDANG) -->
+      <widget class="QWidget" name="page_inbound">
+       <layout class="QVBoxLayout" name="verticalLayout_inbound">
+        <property name="spacing">
+         <number>12</number>
+        </property>
+        <property name="leftMargin">
+         <number>20</number>
+        </property>
+        <property name="topMargin">
+         <number>18</number>
+        </property>
+        <property name="rightMargin">
+         <number>20</number>
+        </property>
+        <property name="bottomMargin">
+         <number>18</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="label_inbound_title">
+          <property name="font">
+           <font>
+            <pointsize>16</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="text">
+           <string>Transaksi Pembelian / Barang Masuk (Inbound)</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_inbound_toolbar">
+          <item>
+           <widget class="QLineEdit" name="lineEdit_search_inbound">
+            <property name="placeholderText">
+             <string>Cari nomor referensi, supplier, atau catatan...</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_add_inbound">
+            <property name="text">
+             <string>Catat Pembelian Masuk</string>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>icons/tambah.png</normaloff>icons/tambah.png</iconset>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_refresh_inbound">
+            <property name="text">
+             <string>Refresh</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="table_inbound_headers"/>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_inbound_detail_title">
+          <property name="font">
+           <font>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="text">
+           <string>Detail Item Transaksi Masuk Terpilih</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="table_inbound_details"/>
+        </item>
+       </layout>
+      </widget>
+      <!-- PAGE 6: TRANSAKSI OUTBOUND (STAF GUDANG) -->
+      <widget class="QWidget" name="page_outbound">
+       <layout class="QVBoxLayout" name="verticalLayout_outbound">
+        <property name="spacing">
+         <number>12</number>
+        </property>
+        <property name="leftMargin">
+         <number>20</number>
+        </property>
+        <property name="topMargin">
+         <number>18</number>
+        </property>
+        <property name="rightMargin">
+         <number>20</number>
+        </property>
+        <property name="bottomMargin">
+         <number>18</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="label_outbound_title">
+          <property name="font">
+           <font>
+            <pointsize>16</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="text">
+           <string>Transaksi Barang Keluar (Outbound)</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_outbound_toolbar">
+          <item>
+           <widget class="QLineEdit" name="lineEdit_search_outbound">
+            <property name="placeholderText">
+             <string>Cari nomor referensi, tujuan, atau catatan...</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_add_outbound">
+            <property name="text">
+             <string>Catat Barang Keluar</string>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>icons/tambah.png</normaloff>icons/tambah.png</iconset>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_refresh_outbound">
+            <property name="text">
+             <string>Refresh</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="table_outbound_headers"/>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_outbound_detail_title">
+          <property name="font">
+           <font>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="text">
+           <string>Detail Item Barang Keluar Terpilih</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="table_outbound_details"/>
+        </item>
+       </layout>
+      </widget>
+      <!-- PAGE 7: STOK OPNAME (STAF GUDANG) -->
+      <widget class="QWidget" name="page_opname">
+       <layout class="QVBoxLayout" name="verticalLayout_opname">
+        <property name="spacing">
+         <number>12</number>
+        </property>
+        <property name="leftMargin">
+         <number>20</number>
+        </property>
+        <property name="topMargin">
+         <number>18</number>
+        </property>
+        <property name="rightMargin">
+         <number>20</number>
+        </property>
+        <property name="bottomMargin">
+         <number>18</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="label_opname_title">
+          <property name="font">
+           <font>
+            <pointsize>16</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="text">
+           <string>Stok Opname &amp; Penyesuaian Fisik</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_opname_toolbar">
+          <item>
+           <widget class="QLineEdit" name="lineEdit_search_opname">
+            <property name="placeholderText">
+             <string>Cari no. opname, SKU, barang, atau alasan...</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_add_opname">
+            <property name="text">
+             <string>Input Stok Opname</string>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>icons/tambah.png</normaloff>icons/tambah.png</iconset>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_refresh_opname">
+            <property name="text">
+             <string>Refresh</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="table_opnames"/>
+        </item>
+       </layout>
+      </widget>
+      <!-- PAGE 8: LOG AKTIVITAS & MUTASI STOK (MANAJER GUDANG) -->
+      <widget class="QWidget" name="page_logs">
+       <layout class="QVBoxLayout" name="verticalLayout_logs">
+        <property name="spacing">
+         <number>12</number>
+        </property>
+        <property name="leftMargin">
+         <number>20</number>
+        </property>
+        <property name="topMargin">
+         <number>18</number>
+        </property>
+        <property name="rightMargin">
+         <number>20</number>
+        </property>
+        <property name="bottomMargin">
+         <number>18</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="label_logs_title">
+          <property name="font">
+           <font>
+            <pointsize>16</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="text">
+           <string>Audit Trail &amp; Riwayat Mutasi Stok</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTabWidget" name="tabWidget_logs">
+          <property name="currentIndex">
+           <number>0</number>
+          </property>
+          <widget class="QWidget" name="tab_activity_logs">
+           <attribute name="title">
+            <string>Log Aktivitas Pengguna (activity_logs)</string>
+           </attribute>
+           <layout class="QVBoxLayout" name="verticalLayout_tab_logs">
+            <item>
+             <layout class="QHBoxLayout" name="horizontalLayout_log_filter">
+              <item>
+               <widget class="QComboBox" name="combo_log_module"/>
+              </item>
+              <item>
+               <widget class="QLineEdit" name="lineEdit_search_log">
+                <property name="placeholderText">
+                 <string>Cari user, aksi, atau deskripsi...</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="btn_filter_log">
+                <property name="text">
+                 <string>Terapkan Filter</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item>
+             <widget class="QTableWidget" name="table_activity_logs"/>
+            </item>
+           </layout>
+          </widget>
+          <widget class="QWidget" name="tab_stock_movements">
+           <attribute name="title">
+            <string>Riwayat Mutasi Stok (stock_movements)</string>
+           </attribute>
+           <layout class="QVBoxLayout" name="verticalLayout_tab_movements">
+            <item>
+             <layout class="QHBoxLayout" name="horizontalLayout_movement_filter">
+              <item>
+               <widget class="QComboBox" name="combo_movement_type"/>
+              </item>
+              <item>
+               <widget class="QLineEdit" name="lineEdit_search_movement">
+                <property name="placeholderText">
+                 <string>Cari SKU, barang, atau nomor referensi...</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="btn_filter_movement">
+                <property name="text">
+                 <string>Terapkan Filter</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item>
+             <widget class="QTableWidget" name="table_stock_movements"/>
+            </item>
+           </layout>
+          </widget>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <!-- PAGE 9: LAPORAN CSV & PDF (MANAJER GUDANG) -->
+      <widget class="QWidget" name="page_reports">
+       <layout class="QVBoxLayout" name="verticalLayout_reports">
+        <property name="spacing">
+         <number>12</number>
+        </property>
+        <property name="leftMargin">
+         <number>20</number>
+        </property>
+        <property name="topMargin">
+         <number>18</number>
+        </property>
+        <property name="rightMargin">
+         <number>20</number>
+        </property>
+        <property name="bottomMargin">
+         <number>18</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="label_reports_title">
+          <property name="font">
+           <font>
+            <pointsize>16</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="text">
+           <string>Laporan Gudang &amp; Ekspor CSV / PDF</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_reports_toolbar">
+          <item>
+           <widget class="QComboBox" name="combo_report_type"/>
+          </item>
+          <item>
+           <widget class="QLabel" name="label_date_from">
+            <property name="text">
+             <string>Dari:</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QDateEdit" name="dateEdit_report_from">
+            <property name="calendarPopup">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="label_date_to">
+            <property name="text">
+             <string>Sampai:</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QDateEdit" name="dateEdit_report_to">
+            <property name="calendarPopup">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_preview_report">
+            <property name="text">
+             <string>Tampilkan</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_export_csv">
+            <property name="text">
+             <string>Ekspor CSV</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_export_pdf">
+            <property name="text">
+             <string>Ekspor PDF</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_report_summary">
+          <property name="text">
+           <string>Ringkasan Laporan: -</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="table_report_preview"/>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
